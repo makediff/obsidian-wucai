@@ -1,6 +1,6 @@
 {
   "name": "wucai-highlights-official",
-  "version": "26.11.29",
+  "version": "26.12.4",
   "description": "Automatically sync your WuCai highlights to Obsidian.",
   "main": "main.js",
   "type": "module",
