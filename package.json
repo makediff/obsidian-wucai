@@ -1,6 +1,6 @@
 {
   "name": "wucai-highlights-official",
-  "version": "26.12.6",
+  "version": "26.12.7",
   "description": "Automatically sync your WuCai highlights to Obsidian.",
   "main": "main.js",
   "type": "module",
@@ -17,5 +17,31 @@
     "page note"
   ],
   "author": "五彩",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "js-base64": "^3.7.8",
+    "moment": "^2.30.1",
+    "nunjucks": "^3.2.4",
+    "prismjs": "^1.30.0"
+  },
+  "devDependencies": {
+    "@lopatnov/rollup-plugin-uglify": "^2.1.5",
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@types/node": "^14.18.63",
+    "@types/nunjucks": "^3.2.6",
+    "@types/prismjs": "^1.26.6",
+    "dotenv": "^10.0.0",
+    "obsidian": "^1.12.3",
+    "rollup": "^4.0.0",
+    "rollup-obfuscator": "^4.1.1",
+    "rollup-plugin-cleanup": "^3.2.1",
+    "rollup-plugin-dotenv": "^0.5.1",
+    "rollup-plugin-svelte": "^7.2.3",
+    "svelte": "^5.55.2",
+    "svelte-preprocess": "^6.0.3",
+    "tslib": "^2.8.1",
+    "typescript": "^5.4.5"
+  }
 }
