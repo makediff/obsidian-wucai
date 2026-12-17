@@ -3,8 +3,8 @@
   "name": "WuCai highlights Official",
   "minAppVersion": "0.12.10",
   "description": "Official WuCai highlights <-> Obsidian integration",
-  "author": "希果壳五彩",
-  "authorUrl": "https://wucainote.com/",
+  "author": "makediff",
+  "authorUrl": "https://github.com/makediff",
   "isDesktopOnly": false,
-  "version": "26.22.10"
+  "version": "26.22.17"
 }
